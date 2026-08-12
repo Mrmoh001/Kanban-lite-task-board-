@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kanban Lite | Muhammad Bello</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <header class="board-header">
+    <h1>Kanban Lite</h1>
+    <p>Drag tasks between columns to track your progress</p>
+  </header>
+
+  <form id="addTaskForm" class="add-task-form">
+    <input type="text" id="taskInput" placeholder="Add a new task..." required>
+    <select id="taskPriority">
+      <option value="low">Low Priority</option>
+      <option value="medium" selected>Medium Priority</option>
+      <option value="high">High Priority</option>
+    </select>
+    <button type="submit">Add Task</button>
+  </form>
+
+  <main class="board">
+
+    <section class="column" id="todo" data-status="todo">
+      <h2>To Do</h2>
+      <div class="task-list" id="todo-list"></div>
+    </section>
+
+    <section class="column" id="inprogress" data-status="inprogress">
+      <h2>In Progress</h2>
+      <div class="task-list" id="inprogress-list"></div>
+    </section>
+
+    <section class="column" id="done" data-status="done">
+      <h2>Done</h2>
+      <div class="task-list" id="done-list"></div>
+    </section>
+
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
